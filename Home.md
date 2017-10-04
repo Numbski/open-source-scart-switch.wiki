@@ -23,3 +23,9 @@ https://www.engadget.com/2007/03/13/how-to-make-a-solid-state-a-v-switcher/
 The point of this exercise is to get comfortable with the hardware, and document any quirks encountered before introducing things like digital logic into the mix.
 
 As you can see in the photos above, I have begun the process of severing the red, green, blue, and csync busses using a 1/16" drill bit.  I will use those holes to solder to the breakout boards, and cut a straight line using a t-square and an xacto knife.  Holding off on the last part, as I won't need to sever all of those lines, and there may be advantages to keeping some of them.  I'm waiting on parts, so I'm stopping here for now.  --numbski, 20170927
+
+20171004 - A few days ago, my package of 10 bus switches arrived.  Unfortunately, my breakout boards were in fact the wrong size, so I am waiting for the right ones to arrive.  I may get impatient and attempt some dead-bug testing using the busboard splitter pictured above.
+
+Also, over on the Shmups forums, I got the suggestion to try using the [MAX7461](https://datasheets.maximintegrated.com/en/ds/MAX7461.pdf) for sync detection.  It appears to me that it detects when sync is lost, so you'd want to invert that logic and watch for the only one *not* pulling its alarm line low.  Seems like they aren't too expensive, so once I get the logic down of manual switching, I may very well give that a go.
+
+[This is the thread where I am discussing it.](https://shmups.system11.org/viewtopic.php?f=6&t=60902&p=1278773)
