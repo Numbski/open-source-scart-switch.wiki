@@ -29,3 +29,13 @@ As you can see in the photos above, I have begun the process of severing the red
 Also, over on the Shmups forums, I got the suggestion to try using the [MAX7461](https://datasheets.maximintegrated.com/en/ds/MAX7461.pdf) for sync detection.  It appears to me that it detects when sync is lost, so you'd want to invert that logic and watch for the only one *not* pulling its alarm line low.  Seems like they aren't too expensive, so once I get the logic down of manual switching, I may very well give that a go.
 
 [This is the thread where I am discussing it.](https://shmups.system11.org/viewtopic.php?f=6&t=60902&p=1278773)
+
+20171010 - My breakout boards arrived today, and re-read how all of this will get wired together.
+
+![](https://i.imgur.com/TgiahHP.jpg)
+
+![](https://i.imgur.com/xl0VWlR.jpg)
+
+![](https://i.imgur.com/1HwpdCN.jpg)
+
+It looks like I will need to tinker - as the output lines of all three ICs should run to the cable off the circuit board, yet it is wired directly to the far end scart socket.  That won't do.  Will need to decide on a way to attach that cable to the circuit board and leave the three scart sockets soldered with connections to the bus switch ICs.  Also need to provide power someplace.
